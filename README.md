@@ -44,7 +44,7 @@
 
 | 프로젝트 | 설명 | 스택 |
 |---|---|---|
-| [**ASKeep**](https://github.com/jiwonsudo/askeep-frontend) | 발표 질문을 모으고 AI가 발표 자료로 먼저 답하는 Q&A 서비스 · 🏆 GDGoC 팀 프로젝트 3위 | React · TanStack Query · STOMP |
+| [**ASKeep**](https://github.com/jiwonsudo/askeep-frontend) | 발표 질문을 모으고 AI가 발표 자료로 먼저 답하는 Q&A 서비스 · 서비스 기획 · 프론트엔드 · 🏆 GDGoC 팀 프로젝트 3위 | React · TanStack Query · STOMP |
 | [**스뮤온 (SMUON)**](https://github.com/jiwonsudo/smu-server-status-viewer) | 상명대 서버 상태 실시간 확인 + AI 장애 분석 · 활성 사용자 1,400+ | Next.js · Go · PostgreSQL |
 | [**에브리프리타임**](https://github.com/jiwonsudo/gaptime) | 에타 시간표 캡처만 올리면 팀플 가능한 시간을 자동으로 찾아주는 서비스 | React · Canvas API · Supabase |
 | [**리플 (Ripple)**](https://github.com/jiwonsudo/ripple-nearby-topic-lounges) | 근처 사람들과 여는 위치 기반 토픽 라운지 iOS 프로토타입 · 기획 · UI/UX 디자이너 · 프론트 | React · TanStack Start · Framer Motion |
